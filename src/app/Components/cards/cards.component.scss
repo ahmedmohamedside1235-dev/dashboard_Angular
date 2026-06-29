@@ -1,0 +1,28 @@
+.cards {
+    color: #212529;
+    font-weight: 600;
+    overflow: hidden;
+
+    .head {
+        background-color: #F49E7C;
+        border-radius: 10px;
+
+        img {
+            width: 100px;
+        }
+
+        h2 {
+            font-size: 20px;
+            font-weight: 600;
+        }
+    }
+
+    .body {
+        .row {
+            p {
+                color: #212529;
+                font-size: 15px;
+            }
+        }
+    }
+}

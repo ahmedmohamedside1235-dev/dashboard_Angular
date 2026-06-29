@@ -1,0 +1,64 @@
+@use "./../../shared.scss" as *;
+
+.content {
+    .row {
+        .part {
+            .item {
+                background-color: #FFFFFF;
+                color: #212529;
+                border-radius: 10px;
+
+                @include responsive(350) {
+                    width: 300px;
+                    margin: auto;
+                }
+            }
+        }
+
+        .part1 {
+            .item {
+                @include responsive(1250) {
+                    width: auto;
+                    max-width: 300px;
+                }
+            }
+        }
+
+        .part2 {
+            .item {
+                @include responsive(350) {
+                    width: 100%;
+                }
+
+                @include responsive(650) {
+                    width: 500px;
+                }
+
+                @include responsive(850) {
+                    width: 700px;
+                }
+
+                @include responsive(1050) {
+                    width: auto;
+                }
+
+                @include responsive(1250) {
+                    width: auto;
+                }
+
+                ul {
+                    li {
+                        button {
+                            color: #212529;
+                            font-weight: 600;
+
+                            &.active {
+                                color: #EE6272;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,23 @@
+<div class="content">
+    <div class="row">
+        @for (client of clients(); track client.name) {
+        <div class="col-md-6 col-lg-4 col-xxl-6">
+            <div class="item mb-3 py-4 px-3">
+                <app-cards [user]="client" [typeUser]="'client'"></app-cards>
+            </div>
+        </div>
+        }@empty {
+        <div class="empty">
+            <div class="icon">
+                <i class="fa-solid fa-user"></i>
+            </div>
+            <h2>No clients found</h2>
+            <p>No clients have been added yet. Start by adding your first client.</p>
+            <button (click)="addClient()" class="btn btn-success">
+                <i class="fa-solid fa-plus"></i>
+                Add Client
+            </button>
+        </div>
+        }
+    </div>
+</div>

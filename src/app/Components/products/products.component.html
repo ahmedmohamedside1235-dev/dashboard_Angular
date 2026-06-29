@@ -1,0 +1,68 @@
+<div class="content">
+    <div class="table-responsive">
+        <table class="table table-hover rounded-3 table-striped table-info ">
+            <thead>
+                <tr>
+                    <th scope="col">#</th>
+                    <th scope="col">title</th>
+                    <th scope="col">price</th>
+                    <th scope="col">quantity</th>
+                    <th scope="col">status</th>
+                    <th scope="col">created_at</th>
+                    <th scope="col">Options</th>
+                </tr>
+            </thead>
+            <tbody>
+                @for (product of products(); track product.id) {
+                <tr>
+                    <th scope="row">{{product.id}}</th>
+                    <td>{{product.title}}</td>
+                    <td>{{product.price}}</td>
+                    <td>{{product.quantity}}</td>
+                    <td><span
+                            class="badge {{(product.status === 'Out of stock') ? 'text-bg-danger' : 'text-bg-success'}}">{{product.status}}</span>
+                    </td>
+                    <td>{{product.created_at}}</td>
+                    <div class="buttons">
+                        <button class="btn btn-info text-light me-2" data-bs-toggle="modal"
+                            data-bs-target="#exampleModal">Edit</button>
+                        <button class="btn btn-danger text-light" (click)="showDelete()">Delete</button>
+                    </div>
+                </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h1 class="modal-title fs-5" id="exampleModalLabel">Edit Product</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="form-group mb-3">
+                        <label for="Title" class="mb-1">Title :</label>
+                        <input type="text" id="title" class="form-control" name="title">
+                    </div>
+                    <div class="form-group mb-3">
+                        <label for="Price" class="mb-1">Price :</label>
+                        <input type="number" min="1" id="Price" class="form-control" name="price">
+                    </div>
+                    <div class="form-group mb-3">
+                        <label for="Quantity" class="mb-1">Quantity :</label>
+                        <input type="number" min="1" id="Quantity" class="form-control" name="quantity">
+                    </div>
+                    <div class="form-group d-block d-flex justify-content-end">
+                        <button class="btn btn-info me-2 text-light" type="submit">Edit</button>
+                        <button class="btn btn-danger" data-bs-dismiss="modal" type="button">Cancel</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

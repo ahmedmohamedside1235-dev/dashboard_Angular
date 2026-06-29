@@ -1,0 +1,30 @@
+.content {
+    color: #212529;
+    font-weight: 600;
+
+    i {
+        color: #6BD5F2;
+        cursor: pointer;
+    }
+
+    .head {
+        background-color: #F49E7C;
+        border-radius: 10px;
+
+        img {
+            width: 100px;
+        }
+
+        h2 {
+            font-size: 20px;
+        }
+    }
+
+    .body {
+        .row {
+            p {
+                color: #212529;
+            }
+        }
+    }
+}

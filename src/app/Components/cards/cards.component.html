@@ -1,0 +1,42 @@
+<div class="cards">
+    <div class="head text-center mb-4">
+        <img src="assets/images/{{(typeUser() === 'admin')? 'admin' : 'client'}}.png" class="img-fluid d-block m-auto"
+            alt="">
+        <h2 class="mt-3">{{user().name}}</h2>
+    </div>
+    <div class="body">
+        <div class="row">
+            <div class="col-12">
+                <div class="item mb-3 d-flex align-items-center">
+                    <p class="me-1 mb-0">Email:</p>
+                    <p class="mb-0">{{user().email}}</p>
+                </div>
+            </div>
+            <div class="col-12">
+                <div class="item mb-3 d-flex align-items-center">
+                    <p class="me-1 mb-0">Gender:</p>
+                    <p class="mb-0">{{user().gender}}</p>
+                </div>
+            </div>
+            @if (typeUser() ==='client') {
+            <div class="col-12">
+                <div class="item mb-3 d-flex align-items-center">
+                    <p class="me-1 mb-0">Age:</p>
+                    <p class="mb-0">{{user().age}}</p>
+                </div>
+            </div>
+            <div class="col-12">
+                <div class="item mb-3 d-flex align-items-center">
+                    <p class="me-1 mb-0">Job Title:</p>
+                    <p class="mb-0">{{user().jobTitle}}</p>
+                </div>
+            </div>
+            }
+            <div class="col-12">
+                <div class="item d-flex align-items-center">
+                    <button class="btn btn-danger d-block w-100 border-0">Ban</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

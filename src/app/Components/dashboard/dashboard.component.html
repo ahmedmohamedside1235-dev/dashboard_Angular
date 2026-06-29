@@ -1,0 +1,50 @@
+<div class="container-fluid py-5">
+    <div class="content">
+        <div class="row">
+            <div class="col-xl-3 col-xxl-4 part part1">
+                <div class="item py-4 px-4 mb-3">
+                    <app-user></app-user>
+                </div>
+            </div>
+
+            <div class="col-xl-9 col-xxl-8 part part2">
+                <div class="item py-4 px-3">
+                    <!--* navbar model -->
+                    <ul class="nav nav-tabs mb-4" id="myTab" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="admins" data-bs-toggle="tab"
+                                data-bs-target="#admins-pane" type="button" role="tab" aria-controls="admins-pane"
+                                aria-selected="true">Admins</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="clients" data-bs-toggle="tab" data-bs-target="#clients-pane"
+                                type="button" role="tab" aria-controls="clients-pane"
+                                aria-selected="false">Clients</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="products" data-bs-toggle="tab" data-bs-target="#products-pane"
+                                type="button" role="tab" aria-controls="products-pane"
+                                aria-selected="false">Products</button>
+                        </li>
+                    </ul>
+
+                    <!--* model-->
+                    <div class="tab-content" id="myTabContent">
+                        <div class="tab-pane fade show active" id="admins-pane" role="tabpanel" aria-labelledby="admins"
+                            tabindex="0">
+                            <app-admins></app-admins>
+                        </div>
+                        <div class="tab-pane fade" id="clients-pane" role="tabpanel" aria-labelledby="clients"
+                            tabindex="0">
+                            <app-clients></app-clients>
+                        </div>
+                        <div class="tab-pane fade" id="products-pane" role="tabpanel" aria-labelledby="products"
+                            tabindex="0">
+                            <app-products></app-products>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

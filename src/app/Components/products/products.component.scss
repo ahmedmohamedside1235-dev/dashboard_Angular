@@ -1,0 +1,9 @@
+.table-responsive {
+    border-radius: 10px;
+    overflow: auto;
+    table {
+        width: max-content;
+        min-width: 100%;
+        overflow: hidden;
+    }
+}

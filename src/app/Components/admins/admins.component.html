@@ -1,0 +1,23 @@
+<div class="content">
+    <div class="row">
+        @for (admin of admins(); track $index) {
+        <div class="col-md-6 col-lg-4 col-xxl-6">
+            <div class="item mb-3 py-4 px-3">
+                <app-cards [user]="admin" [typeUser]="'admin'"></app-cards>
+            </div>
+        </div>
+        }@empty {
+        <div class="empty">
+            <div class="icon">
+                <i class="fa-solid fa-users"></i>
+            </div>
+            <h2>No admins found</h2>
+            <p>No admins have been added yet. Start by adding the first admin to the system.</p>
+            <button (click)="addAdmin()" class="btn btn-success">
+                <i class="fa-solid fa-plus"></i>
+                Add Admin
+            </button>
+        </div>
+        }
+    </div>
+</div>

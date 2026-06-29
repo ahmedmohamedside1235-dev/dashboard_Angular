@@ -1,0 +1,46 @@
+<div class="container py-5">
+    <div class="content py-4">
+        <div class="head text-center d-flex align-items-center flex-column">
+            <i class="fa-solid fa-user-plus mb-2"></i>
+            <h2>Create new user</h2>
+            <p>Fill in the details to add a new user</p>
+        </div>
+        <div class="body py-2">
+            <form>
+                <div class="form-group mb-4">
+                    <label class="mb-2" for="Type">Type :</label>
+                    <select class="form-control" name="type" autocomplete="off" id="Type" required>
+                        <option value="" selected hidden></option>
+                        <option value="admin">Admin</option>
+                        <option value="client">Client</option>
+                        <option value="trader">Trader</option>
+                    </select>
+                </div>
+                <div class="form-group mb-4">
+                    <label class="mb-2" for="Name">Name :</label>
+                    <input type="text" autocomplete="off" required class="form-control" name="name" id="Name">
+                </div>
+                <div class="form-group mb-4">
+                    <label class="mb-2" for="Email">Email :</label>
+                    <input type="email" autocomplete="off" required class="form-control" name="email" id="Email">
+                </div>
+                <div class="form-group mb-4">
+                    <label class="mb-2" for="Password">Password :</label>
+                    <input type="password" autocomplete="off" required class="form-control" name="password" id="Password">
+                </div>
+                <div class="form-group mb-4">
+                    <label class="mb-2" for="Gender">Gender :</label>
+                    <select class="form-control" name="gender" autocomplete="off" id="Gender" required>
+                        <option value="" selected hidden></option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <button class="btn btn-success d-block w-100">Create User <i class="fa-solid fa-person-circle-plus"></i></button>
+                </div>
+
+            </form>
+        </div>
+    </div>
+</div>

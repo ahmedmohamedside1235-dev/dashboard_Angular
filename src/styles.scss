@@ -1,0 +1,56 @@
+/* You can add global styles to this file, and also import other style files */
+@use "bootstrap/scss/bootstrap" as *;
+@use '@fortawesome/fontawesome-free/scss/fontawesome';
+@use '@fortawesome/fontawesome-free/scss/solid';
+@use '@fortawesome/fontawesome-free/scss/brands';
+@use '@fortawesome/fontawesome-free/scss/regular';
+@use 'sweetalert2/src/sweetalert2';
+
+body {
+    background: #232526;
+    background: -webkit-linear-gradient(to left, #414345, #232526);
+    background: linear-gradient(to left, #414345, #232526);
+    color: #212529;
+}
+
+* {
+    font-family: Oswald, sans-serif;
+}
+
+.empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 4rem 2rem;
+    text-align: center;
+
+    .icon {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        background: #e6f1fb;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 1.5rem;
+
+        i {
+            font-size: 36px;
+            color: #185fa5;
+        }
+    }
+
+    h2 {
+        font-size: 18px;
+        font-weight: 500;
+        margin: 0 0 0.5rem;
+    }
+
+    p {
+        font-size: 15px;
+        color: #888;
+        margin: 0 0 1.5rem;
+        max-width: 280px;
+    }
+}
